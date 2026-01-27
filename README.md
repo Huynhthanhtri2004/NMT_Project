@@ -15,7 +15,7 @@ pip install -r requirements.txt
 
 ## 💻 Chạy ứng dụng
 
-### Cách 1: Chạy trực tiếp
+### Cách 1: Chạy trực tiếp trên Visual Studio Code
 ```bash
 python main.py
 ```
@@ -25,26 +25,6 @@ python main.py
 python nmt_gui.py
 ```
 
-### Cách 3: Chạy trong PyCharm
-
-**QUAN TRỌNG:** Để gõ được tiếng Việt trong PyCharm, bạn cần:
-
-1. **Cấu hình Run Configuration:**
-   - Vào `Run` → `Edit Configurations...`
-   - Trong phần `Environment variables`, thêm:
-     ```
-     PYTHONIOENCODING=utf-8
-     PYTHONUTF8=1
-     ```
-
-2. **Hoặc sử dụng script:**
-   ```bash
-   run_pycharm.bat
-   ```
-
-3. **Đảm bảo bàn phím tiếng Việt đã bật:**
-   - Unikey, Vietkey, hoặc Windows IME
-   - Chế độ gõ: Telex hoặc VNI
 
 ## 🎯 Tính năng
 
@@ -72,24 +52,9 @@ NMT_Project/
 └── data/                   # Dataset files
 ```
 
-## ⚠️ Lưu ý về gõ tiếng Việt
-
-Nếu không gõ được dấu tiếng Việt trong PyCharm:
-
-1. **Thêm environment variables trong Run Configuration:**
-   - `PYTHONIOENCODING=utf-8`
-   - `PYTHONUTF8=1`
-
-2. **Hoặc chạy bằng script:**
-   ```bash
-   run_pycharm.bat
-   ```
-
-3. **Kiểm tra bàn phím tiếng Việt:**
-   - Đảm bảo Unikey/Vietkey đã bật
-   - Chế độ gõ đúng (Telex/VNI)
 
 ## 📝 License
 
 Xem file LICENSE trong thư mục data/raw/en-vi.txt/
+
 
